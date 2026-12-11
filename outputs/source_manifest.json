@@ -1,0 +1,32 @@
+{
+  "daily_aqi_by_county_2023": {
+    "url": "https://aqs.epa.gov/aqsweb/airdata/daily_aqi_by_county_2023.zip",
+    "sha256": "2320c7ac34e8bcbdc8ed5c175ae462aa0e9f9551473962af0922c27afe2d37a5",
+    "bytes": 1620727
+  },
+  "annual_aqi_by_county_2023": {
+    "url": "https://aqs.epa.gov/aqsweb/airdata/annual_aqi_by_county_2023.zip",
+    "sha256": "63507c051ebdb62907129eeaccc8a3e9fbcba60c336a7598cf164ae916b4c221",
+    "bytes": 21330
+  },
+  "daily_aqi_by_county_2024": {
+    "url": "https://aqs.epa.gov/aqsweb/airdata/daily_aqi_by_county_2024.zip",
+    "sha256": "4a3dfac4ec0880dd794b139fd7b8ab142b38b9cde0346e708aad37f9cc95dbdc",
+    "bytes": 1625395
+  },
+  "annual_aqi_by_county_2024": {
+    "url": "https://aqs.epa.gov/aqsweb/airdata/annual_aqi_by_county_2024.zip",
+    "sha256": "f6bec6492d0d2a64c557a48ca7d54aa5ac39993051d1eea43d055d9b391d689b",
+    "bytes": 20730
+  },
+  "daily_aqi_by_county_2025": {
+    "url": "https://aqs.epa.gov/aqsweb/airdata/daily_aqi_by_county_2025.zip",
+    "sha256": "d638020444292b4095ccdcc7c56eed92c09f9b88dcae425677996e5966b25b37",
+    "bytes": 1593335
+  },
+  "annual_aqi_by_county_2025": {
+    "url": "https://aqs.epa.gov/aqsweb/airdata/annual_aqi_by_county_2025.zip",
+    "sha256": "72b022b3828c611007df5ededcb5933b0bce877077573dbd66a0c1c66d467130",
+    "bytes": 20477
+  }
+}
